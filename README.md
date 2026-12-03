@@ -1,4 +1,6 @@
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/banner-still-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <img src="assets/banner-light.svg" width="100%" alt="Adriel Jose Villas. Full-stack web developer. AI-augmented. Built with care.">
 </picture>
@@ -80,3 +82,16 @@ Handled the interface, backend, database and sensor integration.
 **BS Information Technology, Cum Laude**<br>
 West Visayas State University, Himamaylan City Campus, 2022 – 2026<br>
 Consistent Dean's Lister and Career Service Professional passer
+
+<br>
+
+<a href="mailto:villasaj9@gmail.com">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/graph-still-dark.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/graph-still-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark.svg">
+    <img src="assets/graph-light.svg" width="100%" alt="A contribution graph that spells out: Hello. I'm Adriel. Let's build.">
+  </picture>
+</a>
+
+<p align="center"><a href="mailto:villasaj9@gmail.com"><b>Email me</b></a></p>
