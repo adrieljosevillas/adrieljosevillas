@@ -1,25 +1,82 @@
-# 💫 About Me:
-👋 About me: I’m Adriel Jose C. Villas, a full-stack developer focused on building reliable, user-friendly web systems with clean UI and organized code. I enjoy turning real-world requirements into scalable features—especially dashboards, reporting modules, and policy-driven workflows.<br><br>🔭 I’m currently working on: a DTI Staff Attendance Tracker—role-based dashboards, holidays/calendar rules, time-in/out policies, and detailed monthly reporting designed for audit-friendly tracking and easy oversight.<br><br>👯 I’m looking to collaborate on: admin dashboards, reporting/analytics features, attendance/workflow systems, and projects that need strong UI polish and clear data logic.<br><br>🤝 I’m looking for help with: deployment hardening (hosting, SSL, CI/CD), performance optimization for data-heavy pages, and improving automated testing coverage.<br><br>🌱 I’m currently learning: system integration patterns, cloud-ready architecture, secure access control (RBAC), and better ways to present insights through reports and summaries.<br><br>💬 Ask me about: attendance logic design, building premium-looking dashboards, role-based permissions, and structuring report modules for clarity and correctness.<br><br>⚡ Fun fact: I love refining UI details until the product feels “premium” and effortless to us
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Adriel Jose Villas. Full-stack web developer. AI-augmented. Built with care.">
+</picture>
 
+<br>
 
-## 🌐 Socials:
-[![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/adrielvillas25) [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/jaysus) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/adrieljosevillas) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/torneyjay) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:villasaj9@gmail.com) 
+<p align="center">
+  <a href="https://adrielvillas.vercel.app"><b>Portfolio</b></a> ·
+  <a href="https://adrielvillas.vercel.app/resume/Adriel-Jose-Villas-Resume.pdf"><b>Resume</b></a> ·
+  <a href="https://www.linkedin.com/in/adriel-jose-villas"><b>LinkedIn</b></a> ·
+  <a href="https://www.behance.net/adrielvillas25"><b>Behance</b></a> ·
+  <a href="mailto:villasaj9@gmail.com"><b>Email</b></a>
+</p>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=plastic&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=plastic&logo=firebase) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=plastic&logo=chart.js&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=plastic&logo=bootstrap&logoColor=white) ![Electron.js](https://img.shields.io/badge/Electron-191970?style=plastic&logo=Electron&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=plastic&logo=laravel&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=plastic&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=plastic&logo=opencv&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![Radix UI](https://img.shields.io/badge/radix%20ui-161618.svg?style=plastic&logo=radix-ui&logoColor=white) ![Semantic UI React](https://img.shields.io/badge/Semantic%20UI%20React-%2335BDB2.svg?style=plastic&logo=SemanticUIReact&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=plastic&logo=SASS&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=plastic&logo=tailwind-css&logoColor=white) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=plastic&logo=web3.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=plastic&logo=vite&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=plastic&logo=apache&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=plastic&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=plastic&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=plastic&logo=supabase&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=plastic&logo=adobe&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=plastic&logo=adobe%20illustrator&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=plastic&logo=adobe%20photoshop&logoColor=white) ![Affinity Designer](https://img.shields.io/badge/affinity%20desginer-%231B72BE.svg?style=plastic&logo=affinity-designer&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=plastic&logo=Arduino&logoColor=white) ![Prezi](https://img.shields.io/badge/Prezi-%23000000.svg?style=plastic&logo=Prezi&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=plastic&logo=firefox&logoColor=#FF7139) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=plastic&logo=riotgames&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=plastic&logo=epicgames&logoColor=white) ![Square Enix](https://img.shields.io/badge/SquareEnix-%23ED1C24.svg?style=plastic&logo=SquareEnix&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=plastic&logo=steam&logoColor=white) ![Ubisoft](https://img.shields.io/badge/Ubisoft-%23F5F5F5.svg?style=plastic&logo=Ubisoft&logoColor=black) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=plastic&logo=unity&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-white?logo=OpenGL&style=plastic) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=plastic&logo=notion&logoColor=white) ![Prettier](https://img.shields.io/badge/prettier-%23F7B93E.svg?style=plastic&logo=prettier&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=plastic&logo=postman&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=plastic&logo=Twilio&logoColor=white) ![Battle.net](https://img.shields.io/badge/battle.net-%2300AEFF.svg?style=plastic&logo=battle.net&logoColor=white) ![EA](https://img.shields.io/badge/ea-%23000000.svg?style=plastic&logo=ea&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=plastic&logo=unrealengine&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=adrieljose&theme=transparent&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=adrieljose&theme=transparent&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=adrieljose&theme=transparent&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+I build and ship complete software, from the interface to the database. My recent work includes a desktop app on the Microsoft Store, a case library for law students, and an air quality system that reads real sensors.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox)
+**I'm looking for a full-time full-stack role.** I'm also open to freelance projects.
 
----
-[![](https://visitcount.itsvg.in/api?id=adrieljose&icon=0&color=0)](https://visitcount.itsvg.in)
+## Selected work
 
-  ## 💰 You can help me by Donating
-  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/nddjay) 
+<a href="https://apps.microsoft.com/detail/9NP8BXWRKQZW">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/jayd-dark.webp">
+    <img src="assets/jayd-light.webp" width="100%" alt="JayD home screen with a money overview and a six-month chart">
+  </picture>
+</a>
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### JayD
+
+A free Windows app that keeps passwords, notes, plans, calendar and spending in one encrypted place. It works offline and needs no account.
+
+`TypeScript` `React` `Electron` `SQLCipher`
+
+**[Get it from the Microsoft Store](https://apps.microsoft.com/detail/9NP8BXWRKQZW)** · [Website](https://adrieljosevillas.github.io) · [Features and security](https://github.com/adrieljosevillas/jayd-releases)
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://klh-law-school-portal.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/klh-dark.webp"><img src="assets/klh-light.webp" width="100%" alt="KLH Law School Portal case library with search and course topics"></picture></a>
+      <h3>KLH Law School Portal</h3>
+      <p>A searchable library of 192 cases, organized by course topic, with bookmarks and reading progress. Built for KLH Law Firm and refined with the lawyer's feedback.</p>
+      <p><code>Python</code> <code>JavaScript</code></p>
+      <p><a href="https://klh-law-school-portal.vercel.app"><b>Open the portal</b></a> · <a href="https://github.com/adrieljosevillas/klh-law-school-portal">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://ecopulse-site.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ecopulse-dark.webp"><img src="assets/ecopulse-light.webp" width="100%" alt="EcoPulse dashboard showing current air quality and a 30-minute forecast"></picture></a>
+      <h3>EcoPulse</h3>
+      <p>Real-time air quality monitoring for Himamaylan City, with live sensor readings, maps and forecasts. I was the only developer on our four-person thesis team.</p>
+      <p><code>PHP</code> <code>MySQL</code> <code>JavaScript</code> <code>IoT sensors</code></p>
+      <p><a href="https://ecopulse-site.netlify.app"><b>Open the dashboard</b></a> · <a href="https://github.com/adrieljosevillas/ECOPULSE">Code</a></p>
+    </td>
+  </tr>
+</table>
+
+## Experience
+
+**Full-Stack Web Developer & Graphic Designer**, KLH Law Firm<br>
+<sub>Apr 2026 – Sep 2026</sub><br>
+Designed and built the KLH Law School Portal, working directly with the lawyer client.
+
+**Web Developer & IT Support Intern**, Department of Trade and Industry<br>
+<sub>Feb 2026 – May 2026</sub><br>
+Built a staff attendance system with real-time geolocation in Laravel, and supported office and event IT.
+
+**Full-Stack Developer**, EcoPulse<br>
+<sub>Aug 2025 – Nov 2025</sub><br>
+Handled the interface, backend, database and sensor integration.
+
+## Tech stack
+
+<table>
+  <tr><td><b>Frontend</b></td><td>TypeScript, JavaScript, React, Next.js, Tailwind CSS</td></tr>
+  <tr><td><b>Backend</b></td><td>PHP, Laravel, Python, Node.js</td></tr>
+  <tr><td><b>Data</b></td><td>PostgreSQL, MySQL, SQLite, Supabase</td></tr>
+</table>
+
+## Education
+
+**BS Information Technology, Cum Laude**<br>
+West Visayas State University, Himamaylan City Campus, 2022 – 2026<br>
+Consistent Dean's Lister and Career Service Professional passer
